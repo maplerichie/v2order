@@ -1,0 +1,42 @@
+# Environment variables and virtual environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+pyvenv.cfg
+.python-version
+
+# Python caching and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Node.js / Frontend dependencies and builds
+node_modules/
+dist/
+build/
+.vite/
+.eslintcache
+*.log
+
+# SQLite Database and local data
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Models Cache & Audio files
+models/
+*.wav
+*.mp3
+
+# OS metadata
+.DS_Store
+Thumbs.db
